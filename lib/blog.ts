@@ -62,7 +62,7 @@ export const blogPosts: BlogPost[] = [
   enrich({
     slug: "vytapeni-zimni-zahrady",
     title: "Vytápění zimní zahrady: co se reálně používá",
-    date: "2026-12-08",
+    date: "2026-12-10",
     image: "/images/clanok-vykurovanie.jpg",
     author: "peter-kurilla",
     excerpt:
