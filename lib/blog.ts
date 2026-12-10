@@ -9,23 +9,7 @@ import { clanekCenaHtml } from "./clanok-cena";
 import { clanekPristresekHtml } from "./clanok-pristresek";
 import { clanekPodzimHtml } from "./clanok-podzim";
 import { clanekPovoleniHtml } from "./clanok-povoleni";
-import { clanekZakladyHtml } from "./clanok-zaklady";
-import { clanekSnihHtml } from "./clanok-snih";
-import { clanekOdvodneniHtml } from "./clanok-odvodneni";
 import { clanekVytapeniHtml } from "./clanok-vytapeni";
-import { clanekVetraniHtml } from "./clanok-vetrani";
-import { clanekElektrikaHtml } from "./clanok-elektrika";
-import { clanekLamelyHtml } from "./clanok-lamely";
-import { clanekPodlahaHtml } from "./clanok-podlaha";
-import { clanekPosuvyHtml } from "./clanok-posuvy";
-import { clanekSeverHtml } from "./clanok-sever";
-import { clanekSiteHtml } from "./clanok-site";
-import { clanekZimniMontazHtml } from "./clanok-zimni-montaz";
-import { clanekZarukaHtml } from "./clanok-zaruka";
-import { clanekRozmerHtml } from "./clanok-rozmer";
-import { clanekBalkonHtml } from "./clanok-balkon";
-import { clanekCisteniHtml } from "./clanok-cisteni";
-import { clanekNabidkaHtml } from "./clanok-nabidka";
 
 /** Autoři článků — jméno, role a oříznutá kulatá fotka. */
 export const autori = {
@@ -76,178 +60,9 @@ function enrich(post: Omit<BlogPost, "contentLength"> & { contentLength?: number
 
 export const blogPosts: BlogPost[] = [
   enrich({
-    slug: "jak-cist-cenovou-nabidku",
-    title: "Jak číst cenovou nabídku: položka po položce",
-    date: "2026-12-10",
-    image: "/images/clanok-ponuka.jpg",
-    author: "peter-kurilla",
-    excerpt:
-      "Dvě nabídky na to stejné se liší o třetinu. Rozdíl je téměř vždy ve třech položkách — a ty bývá v nabídce nejtěžší najít.",
-    summary:
-      "Dobrá nabídka není nejnižší, ale ta, ve které víte, co dostanete. V nabídce mají být konkrétní rozměry, rozpon mezi sloupy, sněhová oblast, typ zasklení, systém profilů, odvodnění, kotvení a základy, doprava i montáž. Rozdíl mezi dvěma nabídkami hledejte ve třech položkách: dimenzování na sníh, typ skla a kotvení se základy. Nejčastěji chybí základy, elektrický přívod, napojení odvodnění, demontáž staré konstrukce a doplňky, které jste považovali za samozřejmost.",
-    category: "Obecné",
-    contentHtml: clanekNabidkaHtml,
-  }),
-  enrich({
-    slug: "cisteni-a-udrzba-zaskleni",
-    title: "Čištění a údržba zasklení: hodina práce dvakrát do roka",
-    date: "2026-12-09",
-    image: "/images/clanok-cistenie.jpg",
-    author: "branislav-kmec",
-    excerpt:
-      "Hliník a sklo jsou bezúdržbové. Vodicí lišty ne — a právě ty rozhodují o tom, jestli se posuvné křídlo po pěti letech otevře jednou rukou.",
-    summary:
-      "Celá údržba zasklené terasy a zimní zahrady má tři části: sklo, vodicí lišty a odvodnění. Sklo stačí umýt dvakrát do roka vlažnou vodou se saponátem, bez abraziv a kyselin. Spodní lištu vysávejte při každém umývání a raz do roka naneste na pojezdy silikonové mazivo — nikdy ne tuk. Žlaby a vtoky propláchněte po padání listí. Před zimou vytáhněte rolety a sítě nahoru a zkontrolujte, jestli v lištách nestojí voda.",
-    category: "Zasklení",
-    contentHtml: clanekCisteniHtml,
-  }),
-  enrich({
-    slug: "pergola-a-zaskleni-na-terase-bytu",
-    title: "Pergola a zasklení na terase bytu a v řadové zástavbě",
-    date: "2026-12-08",
-    image: "/images/clanok-balkon.jpg",
-    author: "viktor-farda",
-    excerpt:
-      "Na terase bytu se nedá betonovat patka a v řadové zástavbě je soused tři metry daleko. Většinou se to i tak dá — jen je třeba vyřešit kotvení a souhlasy.",
-    summary:
-      "U bytu a střešní terasy jsou kromě konstrukce navíc dvě věci: souhlas společenství vlastníků a kotvení bez poškození hydroizolace. Na schůzi vlastníků se chodí s vizualizací, ne s popisem. Ve vyšších podlažích je kritičtější vítr než sníh. V řadové zástavbě rozhoduje vzdálenost od hranice pozemku, odtok vody mimo sousedův pozemek a bočné stínění pro soukromí. Bezrámové zasklení balkonu prodlouží sezónu, ale nenahradí vytápěnou místnost.",
-    category: "Obecné",
-    contentHtml: clanekBalkonHtml,
-  }),
-  enrich({
-    slug: "jak-velka-ma-byt-pergola",
-    title: "Jak velká má být pergola? Měřte nábytek, ne terasu",
-    date: "2026-12-07",
-    image: "/images/clanok-rozmer.jpg",
-    author: "denis-nemec",
-    excerpt:
-      "Nejčastější věc, kterou by zákazníci po realizaci změnili, není barva ani střecha. Je to rozměr — a vždy v jednom směru.",
-    summary:
-      "Pergola se nenavrhuje na plochu existující terasy, ale na nábytek plus průchod okolo něj. Stůl pro šest lidí potřebuje hloubku alespoň 3,5 m, pohodlně 4 m; sezení s pohovkou přibližně 3 × 3 m; kombinace stolu a sezení šířku alespoň 6 m. Na kuchyňskou část připočítejte metr hloubky a gril nechte mimo podstřeší. Při větší hloubce je třeba i větší výška, jinak prostor působí jako tunel — a výšku limituje fasáda, proto se řeší jako první.",
-    category: "Pergoly",
-    contentHtml: clanekRozmerHtml,
-  }),
-  enrich({
-    slug: "zaruka-servis-a-nahradni-dily",
-    title: "Záruka, servis a náhradní díly: co si ověřit před podpisem",
-    date: "2026-12-06",
-    image: "/images/clanok-zaruka.jpg",
-    author: "peter-kurilla",
-    excerpt:
-      "Konstrukce má na domě zůstat dvacet let. Otázka, kdo ji opraví za sedm, je stejně důležitá jako cena — a řeší se téměř nikdy.",
-    summary:
-      "Záruka není jedno číslo: jinak dlouhá je na konstrukci, na povrchovou úpravu a na pohyblivé a elektrické části, kde se reálně něco pokazí. Stejně důležitá je dostupnost náhradních dílů, tedy z jakého systému je konstrukce, a to, jestli montuje vlastní tým nebo subdodavatel. Záruka nikdy nekryje sníh ponechaný nad limit, rolety nechané venku v mrazu, zanesené žlaby, mechanické poškození ani zásah třetí strany. Před podpisem se vyplatí poslat pět konkrétních otázek písemně.",
-    category: "Obecné",
-    contentHtml: clanekZarukaHtml,
-  }),
-  enrich({
-    slug: "montaz-pergoly-v-zime",
-    title: "Dá se pergola stavět v zimě? Ano, a má to výhody",
-    date: "2026-12-05",
-    image: "/images/clanok-zimna-montaz.jpg",
-    author: "branislav-kmec",
-    excerpt:
-      "Od listopadu do února dostáváme stejnou otázku: nemá smysl čekat do jara? Ne — jen je třeba vědět, co se v mrazu dělat dá a co ne.",
-    summary:
-      "Hliníková konstrukce se montuje mechanicky, bez mokrých procesů, takže mráz montáži ani zasklení nebrání. Omezuje jen betonování patek, zemní práce a lepené podlahy — ty se řeší zimní směsí, přípravou dřív nebo odkladem na jaro. Zimní termín má tři výhody: kratší čekání, hotovo před sezónou a více času na rozhodování. Montáž se přerušuje jen při silném větru, sněžení nebo ledu na pracovišti. Kdo chce mít hotovo v dubnu, má volat v prosinci nebo lednu.",
-    category: "Obecné",
-    contentHtml: clanekZimniMontazHtml,
-  }),
-  enrich({
-    slug: "site-proti-hmyzu-a-screen-rolety",
-    title: "Sítě proti hmyzu a screen rolety: nejčastěji doplňovaná věc",
-    date: "2026-12-04",
-    image: "/images/clanok-siete.jpg",
-    author: "viktor-farda",
-    excerpt:
-      "V červnu si to nikdo nepředstaví. Potom přijde první červencový večer se světlem pod střechou a je jasné, proč se to mělo řešit při návrhu.",
-    summary:
-      "Sítě a screen rolety potřebují vodicí lišty, box a u motoru i přívod elektriky — všechno se dá skrýt do profilů, ale jen při výrobě. Dodatečné doplnění znamená lišty na povrchu a vyšší cenu, než stojí samotná roleta. Sítě jsou rolovací, plisované nebo pevné rámové; screen roleta navíc stíní zvenčí, zastaví vítr a dává soukromí. Při motorickém ovládání se vyplatí vetrové čidlo a na zimu se rolety vytahují nahoru, aby nenamrzly do lišt.",
-    category: "Pergoly",
-    contentHtml: clanekSiteHtml,
-  }),
-  enrich({
-    slug: "zimni-zahrada-na-severni-strane",
-    title: "Zimní zahrada na severní straně: má to smysl?",
-    date: "2026-12-03",
-    image: "/images/clanok-sever.jpg",
-    author: "denis-nemec",
-    excerpt:
-      "„Máme terasu na sever, tak to asi nemá smysl.“ Tuto větu slýcháme pravidelně a téměř vždy je to nedorozumění.",
-    summary:
-      "Severní zimní zahrada není kompromis, ale jiný typ prostoru: rozptýlené světlo bez odlesků, stabilní teplota a nulové přehřívání. Hodí se na práci, čtení, jídelnu a rostliny, které nesnášejí přímé slunce, a zůstává příjemná i po horkém dni. Navíc je třeba vyřešit tepelné ztráty — izolační dvojsklo nebo trojsklo, profily s přerušeným tepelným mostem, zdroj tepla pod zasklením a větší podíl pevných polí. U severní pergoly se řeší déšť a vítr, ne stínění.",
-    category: "Zimní zahrady",
-    contentHtml: clanekSeverHtml,
-  }),
-  enrich({
-    slug: "posuvne-dvere-harmonika-nebo-pevne-zaskleni",
-    title: "Posuv, harmonika nebo pevné zasklení? Jak se rozhodnout",
-    date: "2026-12-02",
-    image: "/images/clanok-posuvy.jpg",
-    author: "peter-kurilla",
-    excerpt:
-      "Zasklení se nevybírá podle skla, ale podle toho, jak se otvírá. Právě to rozhoduje, jestli budete prostor používat jako terasu nebo jako místnost.",
-    summary:
-      "Posuvná křídla jsou nejlepší poměr komfortu, těsnosti a ceny, ale celou šířku neotevřou. Bezrámové posuvné zasklení otevře téměř všechno a dá výhled bez rámů, zato má jednosklo a nižší izolaci. Harmonika otevře většinu šířky, potřebuje však místo na složená křídla a dražší kování. Pevné zasklení těsní a izoluje nejlépe a je nejlevnější na metr čtvereční, ale nevětrá. Nejčastější a nejlepší kombinace je velké pevné pole na výhled plus jeden posuv na vstup a větrání.",
-    category: "Zasklení",
-    contentHtml: clanekPosuvyHtml,
-  }),
-  enrich({
-    slug: "podlaha-do-zimni-zahrady-a-na-terasu",
-    title: "Podlaha do zimní zahrady a na terasu pod pergolou",
-    date: "2026-12-01",
-    image: "/images/clanok-podlaha.jpg",
-    author: "branislav-kmec",
-    excerpt:
-      "Konstrukce vydrží desítky let. Podlaha pod ní bývá první věc, kterou zákazníci po pár letech řeší znovu.",
-    summary:
-      "První otázka je, jestli bude prostor vytápěný: v nevytápěné zimní zahradě musí být podlaha mrazuvzdorná jako na venkovní terase, ve vytápěné může být stejná jako v domě. Nejčastěji se používá mrazuvzdorná keramická dlažba, velkoformátová dlažba na terčích, dřevo nebo kompozit a lité povrchy. Důležitější než materiál jsou detaily: výška hotové podlahy známá před výrobou, spád, řešení prahu posuvných dveří, rovina s interiérem a pružná spára po obvodu.",
-    category: "Zimní zahrady",
-    contentHtml: clanekPodlahaHtml,
-  }),
-  enrich({
-    slug: "lamelova-strecha-nebo-pevna-strecha-pergoly",
-    title: "Lamely, pevná střecha nebo sklo? Rozhodnutí, které se neodkládá",
-    date: "2026-11-30",
-    image: "/images/clanok-lamely.jpg",
-    author: "viktor-farda",
-    excerpt:
-      "Při výběru pergoly se většina rozhodnutí dá odložit. Jedno odložit nejde: jaká bude střecha. Od toho se odvíjí cena i to, jak prostor budete používat.",
-    summary:
-      "Pevná střecha chrání před deštěm nejlépe, nemá motory ani elektroniku a je nejlevnější — stín v ní však je stále a může ubrat světlo v místnostech za terasou. Bioklimatické lamely jsou jediná střecha, kterou přizpůsobíte ročnímu období: regulují slunce i větrání, zato potřebují motor a přívod a v zimě mají zůstat zavřené. Zasklená střecha dá maximum světla, ale vyžaduje stínění. Rozhoduje orientace terasy, to co je za ní a jestli plánujete později zasklít boky.",
-    category: "Pergoly",
-    contentHtml: clanekLamelyHtml,
-  }),
-  enrich({
-    slug: "osvetleni-a-elektrika-v-pergole",
-    title: "Osvětlení a elektrika v pergole: co připravit předem",
-    date: "2026-11-29",
-    image: "/images/clanok-elektrika.jpg",
-    author: "denis-nemec",
-    excerpt:
-      "Nejčastěji doplňovaná věc po realizaci není vytápění ani světla. Je to vedení k nim — a to se potom už nedá přidat rozumně.",
-    summary:
-      "Proud v pergole potřebuje víc věcí, než se plánuje: osvětlení v profilech, motor lamel, screen rolety, infrazářiče, zásuvka u sezení, čidla větru a dešťe. Kabely jdou vnitřkem hliníkových profilů, takže vývody musí být na správném místě už při výrobě. Přívod od domu se vede v chráničce pod dlažbou, zapojení dělá elektrikář s revizí. Osvětlení navrhujte do více okruhů s teplou barvou kolem 2700 K — a připravte o jednu chráničku víc, než si myslíte, že potřebujete.",
-    category: "Pergoly",
-    contentHtml: clanekElektrikaHtml,
-  }),
-  enrich({
-    slug: "vetrani-zimni-zahrady-a-kondenzace-na-skle",
-    title: "Větrání zimní zahrady a zarosená skla",
-    date: "2026-11-28",
-    image: "/images/clanok-vetranie.jpg",
-    author: "branislav-kmec",
-    excerpt:
-      "Když někdo píše, že má v zimní zahradě zarosená skla, téměř nikdy to není chyba skla. Je to chyba větrání.",
-    summary:
-      "Vlhkost se sráží tam, kde je sklo nejchladnější — proto se jednosklo rosí mnohem víc než izolační dvojsklo. Kondenzace je informace, ne porucha. Řeší se křížovým větráním, střešní klapkou, pootevřenými lamelami nebo mikroventilací posuvů. Pomáhá větrat krátce a dokořán, nezakrývat sklo závěsy, umístit zdroj tepla pod zasklení a nemít v malém prostoru deset rostlin. Rosení z venkovní strany skla není závada, ale důkaz funkční izolace.",
-    category: "Zimní zahrady",
-    contentHtml: clanekVetraniHtml,
-  }),
-  enrich({
     slug: "vytapeni-zimni-zahrady",
     title: "Vytápění zimní zahrady: co se reálně používá",
-    date: "2026-11-27",
+    date: "2026-12-08",
     image: "/images/clanok-vykurovanie.jpg",
     author: "peter-kurilla",
     excerpt:
@@ -256,45 +71,6 @@ export const blogPosts: BlogPost[] = [
       "Rozhoduje jedna otázka: chcete v zimní zahradě bydlet, nebo si do ní občas sednout. Při občasném použití vyhrávají infrazářiče, které hřejí lidi a ne vzduch. Při celoročním bydlení potřebujete izolační zasklení, těsné posuvy a stálý zdroj tepla — podlahové vytápění, tepelné čerpadlo nebo radiátor napojený na dům, umístěný pod zasklením. Výkon zdroje tepla je přitom druhořadý: o spotřebě rozhoduje sklo a těsnost. Přípravu vedení se vyplatí udělat i tehdy, když vytápění zatím nechcete.",
     category: "Zimní zahrady",
     contentHtml: clanekVytapeniHtml,
-  }),
-  enrich({
-    slug: "odvodneni-pergoly-a-zimni-zahrady",
-    title: "Odvodnění pergoly a zimní zahrady: kam jde všechna ta voda",
-    date: "2026-11-26",
-    image: "/images/clanok-odvodnenie.jpg",
-    author: "viktor-farda",
-    excerpt:
-      "Pergola zvětší plochu, ze které vám do zahrady stéká voda. Při běžné přeháňce jde o stovky litrů v průběhu pár minut.",
-    summary:
-      "Dobře navržená hliníková konstrukce má odvodnění integrované: voda jde skrytými žlaby v rámu a svodem vnitřkem sloupu. Odtud se napojuje do dešťové kanalizace, vsaku nebo nádrže na dešťovou vodu — výpust nad terénem tvoří v mrazu plochu ledu. Nejčastější problémy jsou spád terasy k domu, zapomenutý svod, zanesený vtok, zamrzlá voda ve spodní části svodu a neřešené napojení na střechu domu. U zimní zahrady je součástí odvodnění i prah posuvných dveří.",
-    category: "Pergoly",
-    contentHtml: clanekOdvodneniHtml,
-  }),
-  enrich({
-    slug: "snehove-zatizeni-pergoly",
-    title: "Sníh na střeše pergoly: číslo, které rozhoduje o ceně",
-    date: "2026-11-25",
-    image: "/images/clanok-sneh.jpg",
-    author: "branislav-kmec",
-    excerpt:
-      "Když je jedna nabídka o třetinu nižší, rozdíl je téměř vždy v jedné ze tří věcí. Jednou z nich je dimenzování na sníh.",
-    summary:
-      "Škody nedělá čerstvý sníh, ale mokrý zledovatělý, který na střeše leží týden. Snehové zatížení určuje tloušťku profilů, rozpon mezi sloupy a nakonec i cenu — rozpon je nejdražší část každé pergoly. Dimenzování závisí na sněhové oblasti, nadmořské výšce, typu střechy a tom, jestli na pergolu padá sníh ze střechy domu. Lamely mají v zimě zůstat zavřené, aby zatížení neslo celý rám. Poddimenzovanou nabídku poznáte ze čtyř otázek, ne z fotky.",
-    category: "Pergoly",
-    contentHtml: clanekSnihHtml,
-  }),
-  enrich({
-    slug: "zaklady-a-patky-pod-pergolu",
-    title: "Základy a patky: to, co nikdo nevidí a co rozhoduje o všem",
-    date: "2026-11-24",
-    image: "/images/clanok-zaklady.jpg",
-    author: "denis-nemec",
-    excerpt:
-      "Většina problémů, které jsme u pergol viděli opravovat, neměla příčinu v konstrukci. Měla ji v podkladu.",
-    summary:
-      "Základ nedrží hmotnost konstrukce, ale sníh, vítr míříci nahoru a mrazové nadzvednutí — proto se patky dělají do nezámrzné hloubky. U existující terasy rozhoduje, co je pod dlažbou: nosná betonová deska unese kotvení, dlažba v pískovém loži ne. U nové terasy se patky a chráničky připraví před betonáží, což je nejlevnější fáze celého projektu. Nejčastěji se zapomíná na spád a odtok vody, zámrznou hloubku v dané lokalitě, kotvení do nosné stěny místo zateplení a čas na vytvrdnutí betonu.",
-    category: "Pergoly",
-    contentHtml: clanekZakladyHtml,
   }),
   enrich({
     slug: "zimni-zahrada-a-stavebni-povoleni",
